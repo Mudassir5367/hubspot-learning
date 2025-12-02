@@ -50,7 +50,7 @@ const newContact = {
         email: "mudassir@test.com",
         phone: "0300-1234567"
     },
-};
+}; 
 try {
     const res = await axios.post(
     "https://api.hubapi.com/crm/v3/objects/contacts", newContact,

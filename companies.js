@@ -15,7 +15,7 @@ const getAllCompanies = async () => {
         )
         console.log("Companies fetched successfully:");
         console.log("All companies ====>", res.data);
-    } catch (error) {
+    } catch (error) { 
         console.log('error =========>', error.message);
 
     }

@@ -26,7 +26,7 @@ const associationWithCompany = async (companyId, contactId) => {
     console.log(response.data);
 
   } catch (err) {
-    console.log("ERROR:", err.response?.data || err.message);
+    console.log("ERROR:", err.response?.data || err.message); 
   }
 }
 // associationWithCompany(
